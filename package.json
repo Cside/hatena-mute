@@ -67,7 +67,7 @@
     "vitest": "^0.33.0"
   },
   "dependencies": {
-    "@crxjs/vite-plugin": "git+https://github.com/Cside/chrome-vite-plugin.git#5dc254985df0c9e1adb7145f4176de34141669bc",
+    "@crxjs/vite-plugin": "git+https://github.com/Cside/chrome-vite-plugin.git#5dc254985df0c9e1adb7145f4176de34141669bc&path:/packages/vite-plugin",
     "@cside/browser-extension-utils": "^1.0.3",
     "@sentry/browser": "^7.68.0",
     "@sentry/integrations": "^7.69.0",
