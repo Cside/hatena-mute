@@ -7,6 +7,16 @@ const ALARM_NAME = 'delete-muted-entries';
 const db = new IndexedDb();
 db.open(); // eslint-disable-line @typescript-eslint/no-floating-promises
 
+async function ensureAlarm() {
+  const alarm = await chrome.alarms.get(ALARM_NAME);
+  if (alarm) return;
+
+  await chrome.alarms.create(ALARM_NAME, {
+    delayInMinutes: 0,
+    periodInMinutes: INTERVAL_MINUTES,
+  });
+}
+
 chrome.alarms.onAlarm.addListener(async (alarm) => {
   switch (alarm.name) {
     case ALARM_NAME: {
@@ -30,11 +40,10 @@ chrome.alarms.onAlarm.addListener(async (alarm) => {
   }
 });
 
-chrome.runtime.onInstalled.addListener(async ({ reason }) => {
-  if (reason !== chrome.runtime.OnInstalledReason.INSTALL) return;
+chrome.runtime.onStartup.addListener(async () => {
+  await ensureAlarm();
+});
 
-  await chrome.alarms.create(ALARM_NAME, {
-    delayInMinutes: 0,
-    periodInMinutes: INTERVAL_MINUTES,
-  });
+chrome.runtime.onInstalled.addListener(async () => {
+  await ensureAlarm();
 });
