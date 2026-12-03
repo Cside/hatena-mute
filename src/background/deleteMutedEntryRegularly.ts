@@ -9,11 +9,14 @@ db.open(); // eslint-disable-line @typescript-eslint/no-floating-promises
 
 async function ensureAlarm() {
   const alarm = await chrome.alarms.get(ALARM_NAME);
+
   if (alarm) return;
+  console.info(`[deletion] alarm is created`);
 
   await chrome.alarms.create(ALARM_NAME, {
     delayInMinutes: 0,
     periodInMinutes: INTERVAL_MINUTES,
+    persistAcrossSessions : true, // 拡張が更新されるまでは保持
   });
 }
 

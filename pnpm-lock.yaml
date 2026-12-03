@@ -58,8 +58,8 @@ importers:
         version: 11.0.2
     devDependencies:
       '@types/chrome':
-        specifier: ^0.0.239
-        version: 0.0.239
+        specifier: ^0.3.9
+        version: 0.3.9
       '@types/lodash.zip':
         specifier: ^4.2.7
         version: 4.2.7
@@ -859,14 +859,8 @@ packages:
   '@types/chai@4.3.5':
     resolution: {integrity: sha512-mEo1sAde+UCE6b2hxn332f1g1E8WfYRu6p5SvTKr2ZKC1f7gFJXk4h5PyGP9Dt6gCaG8y8XhwnXWC6Iy2cmBng==}
 
-  '@types/chrome@0.0.239':
-    resolution: {integrity: sha512-s/v0pAdpjqfYdwYPDIRiIQDyXfaLi5u+OyHW2NexhqoTm/KZVqKqS1isK11DVu/iUrAUULtbfKtzLKt3+kHgXQ==}
-
-  '@types/filesystem@0.0.32':
-    resolution: {integrity: sha512-Yuf4jR5YYMR2DVgwuCiP11s0xuVRyPKmz8vo6HBY3CGdeMj8af93CFZX+T82+VD1+UqHOxTq31lO7MI7lepBtQ==}
-
-  '@types/filewriter@0.0.29':
-    resolution: {integrity: sha512-BsPXH/irW0ht0Ji6iw/jJaK8Lj3FJemon2gvEqHKpCdDCeemHa+rI3WBGq5z7cDMZgoLjY40oninGxqk+8NzNQ==}
+  '@types/chrome@0.3.9':
+    resolution: {integrity: sha512-zZP3RKBKKMOid/kHMdZ2y86bufkh4MGGXa9PE/prbqZGWW4jp+2dFVf8ztUVO9QhwCz6Dy2VYQst3pgFjy2HzQ==}
 
   '@types/graceful-fs@4.1.6':
     resolution: {integrity: sha512-Sig0SNORX9fdW+bQuTEovKj3uHcUL6LQKbCrrqb1X7J6/ReAbhCXRAhc+SMejhLELFj2QcyuxmUooZ4bt5ReSw==}
@@ -4497,16 +4491,9 @@ snapshots:
 
   '@types/chai@4.3.5': {}
 
-  '@types/chrome@0.0.239':
+  '@types/chrome@0.3.9':
     dependencies:
-      '@types/filesystem': 0.0.32
       '@types/har-format': 1.2.11
-
-  '@types/filesystem@0.0.32':
-    dependencies:
-      '@types/filewriter': 0.0.29
-
-  '@types/filewriter@0.0.29': {}
 
   '@types/graceful-fs@4.1.6':
     dependencies:
